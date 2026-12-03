@@ -20,7 +20,7 @@
 import PackageDescription
 
 let webEngageVersion = "7.1.3"
-let webEngageChecksum = "7878af2505092b38dd326a0f7ef171c1b987e66003a0f8d65ff3c5c97c3a34a2"
+let webEngageChecksum = "d43cb1124dfbcdc5b8c2eb5cc1d78289f1bedf8fc0e168564dd33bd5c39a0542"
 
 let weLocationVersion = "1.0.2"
 let weLocationChecksum = "56fc5f649b1c75f44dc7dcb8fe3804e32498caee51fc0152f9ac4d88a373553b"
@@ -32,7 +32,7 @@ let weNotificationInboxVersion = "1.2.0"
 let weNotificationInboxChecksum = "5e3fc4a85883162eb22f1f5abcb94fce1cfe95f1799a536fb4aeefdb5420a266"
 
 let wePersonalizationVersion = "1.6.2"
-let wePersonalizationChecksum = "e2b836ad9908319bbfb55fb75da89a0858bb0b962f6f09fc540bded69d01dd7f"
+let wePersonalizationChecksum = "653afb39ec67605e7ff58c140116c1afab11453ddf5d61f89b7930a4035cf06a"
 
 let package = Package(
     name: "webengage-ios-sdk",
