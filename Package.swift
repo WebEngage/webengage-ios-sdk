@@ -19,7 +19,7 @@
 
 import PackageDescription
 
-let webEngageVersion = "temp-7.2.1"
+let webEngageVersion = "7.2.1"
 let webEngageChecksum = "7235da6b3171bfae6ebd59be8c540f9d53129270d4721a472adb27f317a51303"
 
 let weLocationVersion = "1.0.2"
