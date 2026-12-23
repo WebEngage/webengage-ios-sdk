@@ -19,8 +19,8 @@
 
 import PackageDescription
 
-let webEngageVersion = "7.2.0"
-let webEngageChecksum = "6468ef28267cc789ce3a94ce9ce8cccabb9a8fb3805190c8d4b91c2e42f71367"
+let webEngageVersion = "7.2.1"
+let webEngageChecksum = "7235da6b3171bfae6ebd59be8c540f9d53129270d4721a472adb27f317a51303"
 
 let weLocationVersion = "1.0.2"
 let weLocationChecksum = "56fc5f649b1c75f44dc7dcb8fe3804e32498caee51fc0152f9ac4d88a373553b"
