@@ -19,8 +19,8 @@
 
 import PackageDescription
 
-let webEngageVersion = "7.0.4"
-let webEngageChecksum = "ef31f0dbdec2dc49aa475bb76fad8c358c13a3b2a6ed79c43813b8e01922a543"
+let webEngageVersion = "7.0.4-beta"
+let webEngageChecksum = "d5619cd670bc971767f943f31c79545639bb3c3405b64238fda499cc1f6e02fa"
 
 let weLocationVersion = "1.0.0"
 let weLocationChecksum = "dedcd7640a880978b6b75676336507ead223f3669c5e6316e22653405c1487ad"
@@ -33,7 +33,7 @@ let wePersonalizationChecksum = "1a7d94e4b204fcca5433722a19d327a06d3a6b09882d7bb
 
 let package = Package(
     name: "webengage-ios-sdk",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "WebEngageCore", targets: ["WebEngage"]),
         .library(name: "WebEngageLocation", targets: ["WELocationWrapper"]),
